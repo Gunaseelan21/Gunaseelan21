@@ -1,63 +1,76 @@
 <h1 align="center">Hi 👋, I'm Gunaseelan M</h1>
 
 <h3 align="center">
-Aspiring Data Analyst | SQL | Excel | Power BI | Python
+Data & Reporting Analyst | Aspiring Data Analyst | SQL | Power BI | Excel | Python
 </h3>
 
----
-
-### 👨‍💻 About Me
-
-- 🔭 Currently building Data Analytics Projects
-- 🌱 Learning SQL, Python, Power BI and Statistics
-- 📊 Interested in Data Analysis and Business Intelligence
-- 🎯 Goal: Become a Data Analyst
-- 💼 Currently working as QA Testing Engineer
-- 📫 Reach me: your-email@gmail.com
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Gunaseelan21&label=Profile%20Views&color=0e75b6&style=flat" />
+</p>
 
 ---
 
-### 🌐 Connect With Me
+## 👨‍💻 About Me
 
-[LinkedIn](https://www.linkedin.com/in/your-linkedin-profile)
+🔹 Data & Reporting Analyst with experience in SQL reporting and Power BI dashboards
 
----
+🔹 Transitioning from QA Testing to Data Analytics
 
-### 🛠️ Skills
+🔹 Passionate about turning raw data into business insights
 
-- Excel
-- SQL
-- Power BI
-- Python
-- Statistics
-- Data Cleaning
-- Data Visualization
+🔹 Currently improving SQL, Python, Statistics and Data Visualization skills
+
+🔹 Looking for Data Analyst opportunities
 
 ---
 
-### 📂 Featured Projects
+## 🛠️ Skills & Tools
 
-#### 🛒 Superstore Sales Analysis
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode" />
+</p>
 
-- Sales trend analysis
-- Customer segmentation
-- Dashboard creation
-- Business insights
-
-#### 📉 Customer Churn Analysis
-
-- Retention analysis
-- Churn prediction insights
-- KPI dashboard
-- Business recommendations
+| Analytics | Visualization | Database |
+|------------|------------|------------|
+| Excel | Power BI | SQL |
+| Python | Tableau (Learning) | MySQL |
 
 ---
 
-### 📈 GitHub Stats
+## 📊 Featured Projects
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Gunaseelan21&show_icons=true)
+### 🛒 Superstore Sales Analysis
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Gunaseelan21&layout=compact)
+- Sales Trend Analysis
+- Customer Segmentation
+- Revenue Insights
+- Power BI Dashboard
+
+### 📉 Customer Churn Analysis
+
+- Customer Retention Analysis
+- KPI Dashboard
+- Business Recommendations
+- Python + Power BI
+
+---
+
+## 📈 GitHub Stats
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=Gunaseelan21&show_icons=true&theme=default" />
+</p>
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gunaseelan21&layout=compact" />
+</p>
+
+---
+
+## 🌐 Connect With Me
+
+💼 LinkedIn:
+www.linkedin.com/in/gunaseelan-m-data-analyst
 
 ---
 
